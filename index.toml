@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "2e6ad0c6e4a49106c09694d29a7a623c39d1e54053002fdce3ebab9a2581bf2b"
+hash = "8876a72ecbe6fffaf52ab8a440b6ad1911f76687fad9566088d7a15da3cb4158"
 
 [[files]]
 file = "config/DistantHorizons.toml"

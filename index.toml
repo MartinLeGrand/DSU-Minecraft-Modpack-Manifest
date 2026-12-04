@@ -20,7 +20,7 @@ metafile = true
 
 [[files]]
 file = "mods/balm.pw.toml"
-hash = "f8bf884ab53c3fd72d4b849f6636288c20486e53f109a5c0f4fd83266959a345"
+hash = "0f677ec485d818db5576b08c61225eccc79e1fcc4704281fed5ea80b98bb364b"
 metafile = true
 
 [[files]]
@@ -65,7 +65,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
-hash = "eecdc8127f69c74ff55fd183d1f1d7d5ef3e714d73845a239fe9e086147a67b1"
+hash = "5b7c3628b06ad141b98458be2b2040ca493c93491e9b6217c7b93f9b5dc02e61"
 metafile = true
 
 [[files]]
@@ -85,7 +85,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "0c20fea3407ed0db85b4b171f1820a24987f2659946fadd30bae044205041b09"
+hash = "7857e325dbb9122e5fcbb0026529c838f6bccb512f8d59c4e1c7caec9c6009b8"
 metafile = true
 
 [[files]]
@@ -100,12 +100,12 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "1ed7a6439d9c3cd9bc8e7db6a4362eb710de0f4da90b619f883e99f5765e96c0"
+hash = "ca7e831562de1a2207be9a1a6eee3821d766ee72679700ce4bd4ca78c6102786"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "1811d49906aa7a1e7f1230535c6fec91be45129d028f7900cf35571a497e42b3"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
 
 [[files]]
@@ -135,7 +135,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "abd263a280f60df96585cb014014915100cb45622361281b68f99b390b6ba95c"
+hash = "6dbce19672448310d6d6a15f68bd77d6dab1fc656732e0a7d8eb63309d073210"
 metafile = true
 
 [[files]]
@@ -185,7 +185,7 @@ metafile = true
 
 [[files]]
 file = "mods/music-disc-maker.pw.toml"
-hash = "6138c8d743cfa356c1700e74bdbd930fd0297b8694ee63b64e28718af8bc0d8b"
+hash = "66e4dbf66a3e4f09af9c45b94d1d75f67d50042da05f2216a7137fe92a1650bf"
 metafile = true
 
 [[files]]
@@ -225,12 +225,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "869af67848bf3b9ba4384bc9fb0cbe303d35263bd8de75eeabcba796edf4d7c6"
+hash = "dc46f3b0f1ab223be83e675fa405f20f643b8fc23aba654d7463b6f7b72b5d3c"
 metafile = true
 
 [[files]]
 file = "mods/solstice-essentials.pw.toml"
-hash = "04389a3b239b8f2b2b25b936648e270b863ac8a6e04ba1f27dc29293ca6ef3e2"
+hash = "927c37453878ba79db0987ac6d0783227719d83fbae784651a4515b571e3efa4"
 metafile = true
 
 [[files]]
@@ -255,12 +255,12 @@ metafile = true
 
 [[files]]
 file = "mods/veinminer-client.pw.toml"
-hash = "0d2834df01565232dfb6b5dfae5d5d30b76880d88481485fb856fb516bc10324"
+hash = "ca51ec8502277415b5e7450aaf4afdc706a7d06ffa8124ee628a7c532714e36a"
 metafile = true
 
 [[files]]
 file = "mods/veinminer.pw.toml"
-hash = "5e2de893d8c5c257d9fff0d62293b436989f6065b31f4d6c4490df422cf84bcc"
+hash = "403f4eb9321fc24869871a3c20db433f8e009e26ef91afb59c618bb720f932ee"
 metafile = true
 
 [[files]]

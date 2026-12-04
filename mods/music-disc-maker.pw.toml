@@ -1,13 +1,13 @@
 name = "Music Disc Maker"
-filename = "music_disc_maker-3.1.4-fabric-1.21.1.jar"
+filename = "music_disc_maker-3.1.5-fabric-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "63b3e0f59a1e96234df1f2466da1296acbd88988"
+hash = "f343bce2e8987679af4489c735dba922559d34ee"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9560944
+file-id = 9886857
 project-id = 1564253

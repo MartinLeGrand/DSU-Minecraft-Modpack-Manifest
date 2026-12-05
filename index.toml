@@ -6,7 +6,7 @@ hash = "753cdbc54939cb57fbc8165a8dfdc35022ce916ab026582e7a4e709abe3dd90c"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "ac77799dc8efdbe8acb5be83c0cafa9a2c4be299c5a29d7c8e96e96ba4ae5f1c"
+hash = "a75267cfe46c73560e304e8ead13f53c3dbaa433a9bec205da4566d565fda121"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
